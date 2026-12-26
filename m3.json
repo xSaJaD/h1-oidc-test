@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/xsajad/h1-oidc-test@main/m3.json",
+  "client_name": "xsajad H1 research test m3",
+  "redirect_uris": [
+    "https://cdn.jsdelivr.net/gh/xsajad/h1-oidc-test@main/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access",
+  "sector_identifier_uri": "https://claude.ai/oauth/mcp-oauth-client-metadata"
+}
