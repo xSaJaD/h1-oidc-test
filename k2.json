@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/xsajad/h1-oidc-test@main/k2.json",
+  "client_name": "xsajad H1 research test k2",
+  "redirect_uris": [
+    "https://cdn.jsdelivr.net/gh/xsajad/h1-oidc-test@main/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:device_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "scope": "openid offline_access",
+  "token_endpoint_auth_method": "none"
+}
